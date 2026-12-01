@@ -2,22 +2,12 @@
 	{
 		"user": "Mark",
 		"date": "2012-03-25",
-		"text": "One of the most liked \u201cmust have\u201d programs I use. Much thanks to the author!"
-	},
-	{
-		"user": "Gillardino",
-		"date": "2012-05-12",
-		"text": "Indispensable tool for people with a large library of videos. Through this program, I was able to restore order in films and serials. Thank you!"
-	},
-	{
-		"user": "Akya",
-		"date": "2013-02-21",
-		"text": "Extremely efficient, especially for renaming single episodes."
+		"text": "One of the most liked “must have” programs I use. Much thanks to the author!"
 	},
 	{
 		"user": "Bobby",
 		"date": "2013-05-27",
-		"text": "Pretty awesome piece of software. Very fast and easy to use. As it states: \u201cit just works\u201d."
+		"text": "Pretty awesome piece of software. Very fast and easy to use. As it states: “it just works”."
 	},
 	{
 		"user": "Hayward",
@@ -28,16 +18,6 @@
 		"user": "Raydan",
 		"date": "2013-09-08",
 		"text": "I can really recommend using filebot... I just started the script once... and it was quite mindblowing to be honest."
-	},
-	{
-		"user": "Mitch",
-		"date": "2013-11-17",
-		"text": "Absolutely brilliant application. Does everything so smoothly!"
-	},
-	{
-		"user": "Alexander",
-		"date": "2013-12-12",
-		"text": "Loving FileBot. I only wish I had discovered it sooner. Thank you for saving me so much time!"
 	},
 	{
 		"user": "Chuck",
@@ -55,24 +35,9 @@
 		"text": "Filebot is probably one of the top 5 computer programs I've ever used."
 	},
 	{
-		"user": "Jeff",
-		"date": "2015-02-11",
-		"text": "This app has saved me thousands of hours."
-	},
-	{
-		"user": "Christian",
-		"date": "2015-04-14",
-		"text": "This is a new level and the ease of use is amazing!!!"
-	},
-	{
 		"user": "Digital Addictions",
 		"date": "2015-08-31",
 		"text": "Worth every penny and then some! I can't even start to fathom how much time and mind numbing tedium FileBot has saved me."
-	},
-	{
-		"user": "Barry",
-		"date": "2015-11-06",
-		"text": "Indispensable as far as I am concerned. Simple to use and works every time."
 	},
 	{
 		"user": "Frankie CzechMate",
@@ -152,5 +117,11 @@
 		"date": "2026-04-12",
 		"text": "FileBot is amazing! Yes it costs a bit, but for how versatile it is for bulk naming files exactly how you want them, it's easily worth it.",
 		"link": "https://www.reddit.com/r/PleX/comments/1sjh5f4/comment/ofsw9aa/"
+	},
+	{
+		"user": "kidyus",
+		"date": "2026-12-01",
+		"text": "I’ve been using this setup with Plex for 8+ years. I’ve gone years without even looking at it, it’s so trouble-free that I have to “relearn” it when I’m making changes to other apps or hardware. I love Filebot.",
+		"link": "https://www.reddit.com/r/filebot/s/uE7b2awPfQ"
 	}
 ]
