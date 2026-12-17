@@ -99,6 +99,13 @@ function getData() {
 		thumb: 'images/youtube/revert.thumb.webp',
 		filter: location.hash != '#mas'
 	}, {
+		// Tutorial: FileBot Context Menu
+		anchor: '#filebot-context-menu',
+		video: 'https://www.youtube.com/watch?v=SZMWd_hK1jw&list=PLdPvEJhzxLMBBQrv9pmVumjzdGoEbQcH9',
+		image: 'images/youtube/context-menu.webp',
+		thumb: 'images/youtube/context-menu.thumb.webp',
+		filter: location.hash.length == 0 || location.hash == '#msi' || location.hash == '#appx'
+	}, {
 		// Screenshot: Rename TV Series
 		anchor: '#rename-screenshot',
 		link: 'https://www.filebot.net/manual.html',
