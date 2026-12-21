@@ -1,15 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <update>
-	<name>FileBot 5.3.0</name>
-	<revision>11096</revision>
+	<name>FileBot 5.3.1</name>
+	<revision>r11181</revision>
 	<title>New updates available</title>
 	<message><![CDATA[<html>
-		<b>FileBot 5.3.0</b><br>
+		<b>FileBot 5.3.1</b><br>
 		This release features:<br>
 		+ Improved movie / series / episode auto-detection<br>
-		+ Improved column edit behaviour<br>
+		+ Improved support for very long file paths<br>
+		+ Improved Column Edit tools<br>
 		+ Lots of minor improvements and bug fixes<br>
 	</html>]]></message>
-	<discussion><![CDATA[https://forum.filebot.net/viewtopic.php?p=65513#p65513]]></discussion>
+	<discussion><![CDATA[https://forum.filebot.net/viewtopic.php?p=67111#p67111]]></discussion>
 	<download><![CDATA[https://www.filebot.net/download.html]]></download>
 </update>
