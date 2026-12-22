@@ -40,7 +40,7 @@ f.withWriter('UTF-8') { writer ->
 			}
 			snapshot('https://www.filebot.net/qnap/filebot-snapshot.png')
 			tutorialLink('https://www.filebot.net/cli.html')
-			forumLink('https://www.filebot.net/forums/')
+			forumLink('https://forum.filebot.net/')
 		}
 
 		// FileBot Node
